@@ -1,0 +1,47 @@
+<svg viewBox="0 0 640 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ct cd">
+<style>text{fill:#56635b;font:11px "IBM Plex Mono",monospace}.t{fill:#18211c}.b{fill:#2f6b4f}.g{stroke:#d6ddd8}</style>
+<title id="ct">서구의회에서 마치광장이 나온 회의 수, 해마다</title>
+<desc id="cd">2016년 1회의, 2017년 3회의, 2018년 5회의, 2019년 2회의, 2020년 1회의, 2021년 4회의, 2022년 4회의, 2023년 5회의, 2024년 12회의, 2025년 13회의, 2026년 1회의</desc>
+<line class="g" x1="44" x2="624" y1="226.0" y2="226.0"/>
+<text x="38" y="230.0" text-anchor="end">0</text>
+<line class="g" x1="44" x2="624" y1="159.3" y2="159.3"/>
+<text x="38" y="163.3" text-anchor="end">5</text>
+<line class="g" x1="44" x2="624" y1="92.7" y2="92.7"/>
+<text x="38" y="96.7" text-anchor="end">10</text>
+<line class="g" x1="44" x2="624" y1="26.0" y2="26.0"/>
+<text x="38" y="30.0" text-anchor="end">15</text>
+<rect class="b" x="53.5" y="212.7" width="33.7" height="13.3"/>
+<text class="t" x="70.4" y="207.7" text-anchor="middle">1</text>
+<text x="70.4" y="242" text-anchor="middle">2016</text>
+<rect class="b" x="106.2" y="186.0" width="33.7" height="40.0"/>
+<text class="t" x="123.1" y="181.0" text-anchor="middle">3</text>
+<text x="123.1" y="242" text-anchor="middle">2017</text>
+<rect class="b" x="158.9" y="159.3" width="33.7" height="66.7"/>
+<text class="t" x="175.8" y="154.3" text-anchor="middle">5</text>
+<text x="175.8" y="242" text-anchor="middle">2018</text>
+<rect class="b" x="211.7" y="199.3" width="33.7" height="26.7"/>
+<text class="t" x="228.5" y="194.3" text-anchor="middle">2</text>
+<text x="228.5" y="242" text-anchor="middle">2019</text>
+<rect class="b" x="264.4" y="212.7" width="33.7" height="13.3"/>
+<text class="t" x="281.3" y="207.7" text-anchor="middle">1</text>
+<text x="281.3" y="242" text-anchor="middle">2020</text>
+<rect class="b" x="317.1" y="172.7" width="33.7" height="53.3"/>
+<text class="t" x="334.0" y="167.7" text-anchor="middle">4</text>
+<text x="334.0" y="242" text-anchor="middle">2021</text>
+<rect class="b" x="369.9" y="172.7" width="33.7" height="53.3"/>
+<text class="t" x="386.7" y="167.7" text-anchor="middle">4</text>
+<text x="386.7" y="242" text-anchor="middle">2022</text>
+<rect class="b" x="422.6" y="159.3" width="33.7" height="66.7"/>
+<text class="t" x="439.5" y="154.3" text-anchor="middle">5</text>
+<text x="439.5" y="242" text-anchor="middle">2023</text>
+<rect class="b" x="475.3" y="66.0" width="33.7" height="160.0"/>
+<text class="t" x="492.2" y="61.0" text-anchor="middle">12</text>
+<text x="492.2" y="242" text-anchor="middle">2024</text>
+<rect class="b" x="528.0" y="52.7" width="33.7" height="173.3"/>
+<text class="t" x="544.9" y="47.7" text-anchor="middle">13</text>
+<text x="544.9" y="242" text-anchor="middle">2025</text>
+<rect class="b" x="580.8" y="212.7" width="33.7" height="13.3"/>
+<text class="t" x="597.6" y="207.7" text-anchor="middle">1</text>
+<text x="597.6" y="242" text-anchor="middle">2026</text>
+<text x="44" y="262">회의 수 · 2026년은 9월까지 · 2024년 대전시의회 2회의 따로</text>
+</svg>

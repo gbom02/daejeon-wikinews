@@ -1,0 +1,41 @@
+<!doctype html><html lang="ko"><head><meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base target="_top"><style>html,body{margin:0;background:transparent}</style></head><body>
+<style>
+.viz-root{color-scheme:light;--surface:#fff;--ink:#1C2321;--muted:#5A6662;--line:#D9DED8;--s1:#2a78d6;--s2:#eb6834;
+ font-family:"Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;background:var(--surface);color:var(--ink);max-width:720px;margin:0 auto;padding:20px}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface:#1C2322;--ink:#E6EBE8;--muted:#A3AFAA;--line:#2F3937;--s1:#3987e5;--s2:#d95926}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface:#1C2322;--ink:#E6EBE8;--muted:#A3AFAA;--line:#2F3937;--s1:#3987e5;--s2:#d95926}
+h2{font-size:20px;margin:0 0 4px;line-height:1.35} .dek{color:var(--muted);font-size:14px;margin:0 0 14px}
+.keys{display:flex;gap:18px;list-style:none;padding:0;margin:0 0 6px;font-size:13px;color:var(--ink)}
+.keys i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+svg{width:100%;height:auto;overflow:visible} .grid{stroke:var(--line);stroke-width:1}
+.ax{fill:var(--muted);font-size:12px} .val{fill:var(--ink);font-size:13px;font-weight:600}
+.d1{fill:var(--s1);stroke:var(--surface);stroke-width:2} .d2{fill:var(--s2);stroke:var(--surface);stroke-width:2} .d3{fill:var(--ink);stroke:var(--surface);stroke-width:2} .conn{stroke:var(--muted);stroke-width:2} .gap{fill:var(--muted);font-size:12px}
+.dot{fill:var(--ink);stroke:var(--surface);stroke-width:2} .lead{stroke:var(--muted);stroke-width:1}
+.r105{stroke:var(--ink);stroke-width:2;stroke-dasharray:5 4}
+.note{fill:var(--ink);font-size:12px} .note .sub{fill:var(--muted)}
+.hit:focus{outline:none} .hit:focus rect.s1,.hit:hover rect.s1{filter:brightness(1.08)}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--surface);font-size:12px;line-height:1.5;padding:6px 9px;border-radius:6px;display:none;white-space:nowrap}
+.src{color:var(--muted);font-size:12px;margin-top:10px;line-height:1.6}
+details{margin-top:8px;font-size:13px} table{border-collapse:collapse;margin-top:6px} th,td{padding:4px 10px;border-bottom:1px solid var(--line);text-align:right}
+</style><div class="viz-root">
+<h2>대전 2040 계획인구, 통계청 추계보다 최대 11만 명 많다</h2>
+<p class="dek">2040 대전도시기본계획(2024년 의회 제출안)의 단계별 계획인구. 파란 점은 계획안이 근거로 든 통계청 장래추계인구, 주황 점은 여기에 개발사업 등으로 늘어날 인구를 더해 시가 정한 계획인구다. 2025년 실제 인구는 1단계 목표에 못 미쳤다.</p>
+<ul class="keys"><li><i class="k" style="background:var(--s2)"></i>계획인구</li><li><i class="k" style="background:var(--s1)"></i>통계청 장래추계인구</li><li><i style="background:var(--ink);border-radius:2px"></i>실제 인구</li></ul>
+<svg viewBox="0 0 680 420" role="img" aria-label="2025~2040년 단계별 계획인구와 통계청 추계, 2025년 실제 인구">
+<line class="grid" x1="60" x2="640" y1="376.0" y2="376.0"/><text class="ax" x="52" y="380.0" text-anchor="end">135만</text><line class="grid" x1="60" x2="640" y1="289.5" y2="289.5"/><text class="ax" x="52" y="293.5" text-anchor="end">140만</text><line class="grid" x1="60" x2="640" y1="203.0" y2="203.0"/><text class="ax" x="52" y="207.0" text-anchor="end">145만</text><line class="grid" x1="60" x2="640" y1="116.5" y2="116.5"/><text class="ax" x="52" y="120.5" text-anchor="end">150만</text><line class="grid" x1="60" x2="640" y1="30.0" y2="30.0"/><text class="ax" x="52" y="34.0" text-anchor="end">155만</text><g class="hit" tabindex="0" data-tip="2025년(1단계)|계획인구 149만 명|통계청 추계 146만 5,021명|차이 24,979명"><rect x="92.5" y="30" width="80" height="346" fill="transparent"/><line class="conn" x1="132.5" x2="132.5" y1="168.0" y2="142.8"/><circle class="d1" cx="132.5" cy="177.0" r="7"/><circle class="d2" cx="132.5" cy="133.8" r="7"/><text class="val" x="146.5" y="137.8">149만</text><text class="gap" x="146.5" y="159.4">+2.5만</text><text class="ax" x="132.5" y="398.0" text-anchor="middle">2025년</text></g><g class="hit" tabindex="0" data-tip="2030년(2단계)|계획인구 152만 명|통계청 추계 142만 7,350명|차이 92,650명"><rect x="237.5" y="30" width="80" height="346" fill="transparent"/><line class="conn" x1="277.5" x2="277.5" y1="233.2" y2="90.9"/><circle class="d1" cx="277.5" cy="242.2" r="7"/><circle class="d2" cx="277.5" cy="81.9" r="7"/><text class="val" x="291.5" y="85.9">152만</text><text class="gap" x="291.5" y="166.0">+9.3만</text><text class="ax" x="277.5" y="398.0" text-anchor="middle">2030년</text></g><g class="hit" tabindex="0" data-tip="2035년(3단계)|계획인구 151만 명|통계청 추계 139만 9,051명|차이 110,949명"><rect x="382.5" y="30" width="80" height="346" fill="transparent"/><line class="conn" x1="422.5" x2="422.5" y1="282.1" y2="108.2"/><circle class="d1" cx="422.5" cy="291.1" r="7"/><circle class="d2" cx="422.5" cy="99.2" r="7"/><text class="val" x="436.5" y="103.2">151만</text><text class="gap" x="436.5" y="199.2">+11.1만</text><text class="ax" x="422.5" y="398.0" text-anchor="middle">2035년</text></g><g class="hit" tabindex="0" data-tip="2040년(4단계)|계획인구 148만 명|통계청 추계 136만 9,261명|차이 110,739명"><rect x="527.5" y="30" width="80" height="346" fill="transparent"/><line class="conn" x1="567.5" x2="567.5" y1="333.7" y2="160.1"/><circle class="d1" cx="567.5" cy="342.7" r="7"/><circle class="d2" cx="567.5" cy="151.1" r="7"/><text class="val" x="581.5" y="155.1">148만</text><text class="gap" x="581.5" y="250.9">+11.1만</text><text class="ax" x="567.5" y="398.0" text-anchor="middle">2040년</text></g><g class="hit" tabindex="0" data-tip="2025년 말 실제 인구|144만 729명|(com: 행정안전부 주민등록 인구통계 2025년 12월 말(대전시 발표, 트윅24 2026.1.5 보도로 확인))"><rect class="d3" x="125.5" y="212.0" width="14" height="14" rx="2"/><text class="note" text-anchor="end" x="118.5" y="217.0"><tspan x="118.5">실제 144만</tspan><tspan x="118.5" dy="15" class="sub">2025년 말</tspan></text></g><g class="hit" tabindex="0" data-tip="통계청 추계의 105%|143만 7,724명|김영삼 위원이 말한 지침 기준(지침 원문은 확인 중)"><line class="r105" x1="533.5" x2="577.5" y1="224.2" y2="224.2"/><text class="note" x="527.5" y="228.2" text-anchor="end">105% 선 143.8만</text></g>
+</svg>
+<details><summary>표로 보기(단위 명)</summary><table><thead><tr><th scope="col">연도</th><th scope="col">통계청 추계</th><th scope="col">사회적 증가</th><th scope="col">계획인구</th></tr></thead><tbody><tr><th scope="row">2025</th><td>1,465,021</td><td>28,992</td><td>1,490,000</td></tr><tr><th scope="row">2030</th><td>1,427,350</td><td>99,601</td><td>1,520,000</td></tr><tr><th scope="row">2035</th><td>1,399,051</td><td>111,504</td><td>1,510,000</td></tr><tr><th scope="row">2040</th><td>1,369,261</td><td>111,504</td><td>1,480,000</td></tr></tbody></table></details>
+<p class="src">출처: 2040 대전도시기본계획(안) 의견청취 의안(대전시의회, 2024) '계획인구 설정' 표. 계획인구는 시가 천 단위로 조정한 값. 세로축은 135만 명부터 시작한다. 실제 인구는 행정안전부 주민등록 인구통계(2025년 12월 말, 대전시 2026년 1월 발표). 105% 선은 2025년 11월 14일 행정사무감사에서 김영삼 위원이 말한 기준을 대전뉴스위키가 계산(지침 원문은 확인 중). 그림: 대전뉴스위키</p>
+</div><div id="tip"></div>
+<script>
+const tip=document.getElementById('tip');
+document.querySelectorAll('.hit').forEach(g=>{
+ const show=(x,yy)=>{tip.innerHTML=g.dataset.tip.split('|').join('<br>');tip.style.display='block';tip.style.left=(x+14)+'px';tip.style.top=(yy-10)+'px';};
+ g.addEventListener('mousemove',e=>show(e.clientX,e.clientY));
+ g.addEventListener('mouseleave',()=>tip.style.display='none');
+ g.addEventListener('focus',()=>{const r=g.getBoundingClientRect();show(r.right,r.top+20);});
+ g.addEventListener('blur',()=>tip.style.display='none');
+});
+</script>
+<script>(function(){function s(){parent.postMessage({dwnFigHeight:document.documentElement.scrollHeight},'*')}addEventListener('load',s);addEventListener('resize',s);if(window.ResizeObserver)new ResizeObserver(s).observe(document.body);s()})();</script>
+</body></html>

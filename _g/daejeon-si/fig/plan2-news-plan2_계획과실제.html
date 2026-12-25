@@ -1,0 +1,39 @@
+<!doctype html><html lang="ko"><head><meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base target="_top"><style>html,body{margin:0;background:transparent}</style></head><body>
+<style>
+.viz-root{color-scheme:light;--surface:#fff;--ink:#1C2321;--muted:#5A6662;--line:#D9DED8;--s1:#2a78d6;--s2:#eb6834;
+ font-family:"Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;background:var(--surface);color:var(--ink);max-width:720px;margin:0 auto;padding:20px}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface:#1C2322;--ink:#E6EBE8;--muted:#A3AFAA;--line:#2F3937;--s1:#3987e5;--s2:#d95926}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface:#1C2322;--ink:#E6EBE8;--muted:#A3AFAA;--line:#2F3937;--s1:#3987e5;--s2:#d95926}
+h2{font-size:20px;margin:0 0 4px;line-height:1.35} .dek{color:var(--muted);font-size:14px;margin:0 0 14px}
+.keys{display:flex;gap:18px;list-style:none;padding:0;margin:0 0 6px;font-size:13px;color:var(--ink)}
+.keys i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+svg{width:100%;height:auto;overflow:visible} .grid{stroke:var(--line);stroke-width:1}
+.ax{fill:var(--muted);font-size:12px} .val{fill:var(--ink);font-size:13px;font-weight:600}
+.d1{fill:var(--s1);stroke:var(--surface);stroke-width:2} .d2{fill:var(--s2);stroke:var(--surface);stroke-width:2} .d3{fill:var(--ink);stroke:var(--surface);stroke-width:2} .conn{stroke:var(--muted);stroke-width:2} .gap{fill:var(--muted);font-size:12px}
+.dot{fill:var(--ink);stroke:var(--surface);stroke-width:2} .lead{stroke:var(--muted);stroke-width:1}
+.r105{stroke:var(--ink);stroke-width:2;stroke-dasharray:5 4}
+.note{fill:var(--ink);font-size:12px} .note .sub{fill:var(--muted)}
+.hit:focus{outline:none} .hit:focus rect.s1,.hit:hover rect.s1{filter:brightness(1.08)}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--surface);font-size:12px;line-height:1.5;padding:6px 9px;border-radius:6px;display:none;white-space:nowrap}
+.src{color:var(--muted);font-size:12px;margin-top:10px;line-height:1.6}
+details{margin-top:8px;font-size:13px} table{border-collapse:collapse;margin-top:6px} th,td{padding:4px 10px;border-bottom:1px solid var(--line);text-align:right}
+</style><div class="viz-root">
+<h2>목표 해가 지난 세 번, 모두 실제보다 컸다</h2>
+<p class="dek">1991년부터 세운 대전 도시기본계획 다섯 번의 계획인구와 목표 해의 실제 인구.</p>
+<ul class="keys"><li><i class="k" style="background:var(--s2)"></i>계획인구</li><li><i style="background:var(--ink);border-radius:2px"></i>목표 해의 실제 인구</li></ul>
+<svg viewBox="0 0 460 360" style="max-width:620px;display:block" role="img" aria-label="도시기본계획 다섯 번의 계획인구와 목표 해의 실제 인구"><line class="grid" x1="108.7" x2="108.7" y1="14" y2="332"/><text class="ax" x="108.7" y="352" text-anchor="middle">140만</text><line class="grid" x1="195.5" x2="195.5" y1="14" y2="332"/><text class="ax" x="195.5" y="352" text-anchor="middle">160만</text><line class="grid" x1="282.4" x2="282.4" y1="14" y2="332"/><text class="ax" x="282.4" y="352" text-anchor="middle">180만</text><line class="grid" x1="369.2" x2="369.2" y1="14" y2="332"/><text class="ax" x="369.2" y="352" text-anchor="middle">200만</text><g class="hit" tabindex="0" data-tip="2001년 목표(1991년 승인)|계획인구 165만 명|실제 2002년 11월 의회 문답(정확한 값 아님)"><rect x="0" y="16" width="460" height="60" fill="transparent"/><text class="val" x="0" y="46">2001년</text><text class="ax" x="0" y="63">1991년 승인</text><line class="conn" x1="139.4" x2="208.2" y1="46" y2="46"/><rect class="d3" x="123.4" y="39" width="14" height="14" rx="2"/><text class="ax" x="130.4" y="70" text-anchor="middle">145만 미만</text><text class="gap" x="173.8" y="36" text-anchor="middle">20만 넘게 모자람</text><circle class="d2" cx="217.2" cy="46" r="7"/><text class="val" x="217.2" y="70" text-anchor="middle">165만</text></g><g class="hit" tabindex="0" data-tip="2016년 목표(1996년 승인)|계획인구 210만 명|실제 151만 4,370명"><rect x="0" y="80" width="460" height="60" fill="transparent"/><text class="val" x="0" y="110">2016년</text><text class="ax" x="0" y="127">1996년 승인</text><line class="conn" x1="167.3" x2="403.6" y1="110" y2="110"/><rect class="d3" x="151.3" y="103" width="14" height="14" rx="2"/><text class="ax" x="158.3" y="134" text-anchor="middle">151만</text><text class="gap" x="285.5" y="100" text-anchor="middle">58만 5,630명 모자람</text><circle class="d2" cx="412.6" cy="110" r="7"/><text class="val" x="412.6" y="134" text-anchor="middle">210만</text></g><g class="hit" tabindex="0" data-tip="2020년 목표(2006년 승인)|계획인구 200만 명|실제 146만 3,882명"><rect x="0" y="144" width="460" height="60" fill="transparent"/><text class="val" x="0" y="174">2020년</text><text class="ax" x="0" y="191">2006년 승인</text><line class="conn" x1="145.4" x2="360.2" y1="174" y2="174"/><rect class="d3" x="129.4" y="167" width="14" height="14" rx="2"/><text class="ax" x="136.4" y="198" text-anchor="middle">146만</text><text class="gap" x="252.8" y="164" text-anchor="middle">53만 6,118명 모자람</text><circle class="d2" cx="369.2" cy="174" r="7"/><text class="val" x="369.2" y="198" text-anchor="middle">200만</text></g><g class="hit" tabindex="0" data-tip="2030년 목표(2013년 확정)|계획인구 185만 명|목표 해가 아직 오지 않음"><rect x="0" y="208" width="460" height="60" fill="transparent"/><text class="val" x="0" y="238">2030년</text><text class="ax" x="0" y="255">2013년 확정</text><text class="gap" x="316.1" y="260">목표 해 전</text><circle class="d2" cx="304.1" cy="238" r="7"/><text class="val" x="316.1" y="242">185만</text></g><g class="hit" tabindex="0" data-tip="2040년 목표(2024년 확정)|계획인구 148만 명|목표 해가 아직 오지 않음"><rect x="0" y="272" width="460" height="60" fill="transparent"/><text class="val" x="0" y="302">2040년</text><text class="ax" x="0" y="319">2024년 확정</text><text class="gap" x="155.4" y="324">목표 해 전</text><circle class="d2" cx="143.4" cy="302" r="7"/><text class="val" x="155.4" y="306">148만</text></g></svg>
+<details><summary>표로 보기</summary><table><thead><tr><th scope="col">목표 해</th><th scope="col">계획인구</th><th scope="col">실제 인구</th></tr></thead><tbody><tr><th scope="row">2001</th><td>165만</td><td>2002년 11월 의회 문답(정확한 값 아님)</td></tr><tr><th scope="row">2016</th><td>210만</td><td>151만 4,370명</td></tr><tr><th scope="row">2020</th><td>200만</td><td>146만 3,882명</td></tr><tr><th scope="row">2030</th><td>185만</td><td>-</td></tr><tr><th scope="row">2040</th><td>148만</td><td>-</td></tr></tbody></table></details>
+<p class="src">출처: 계획인구는 「2026년 대전도시계획 업무편람」(대전시). 2030년은 2013년 의회에 낸 계획안과 2019년 변경 계획의 숫자이고, 편람의 2013년 칸에는 180만으로 적혀 있다. 실제 인구는 행정안전부 주민등록 인구통계(12월 말). 2001년은 2002년 11월 22일 행정사무감사에서 "145만이 채 안되지요?"라는 물음에 국장이 "예"라고 답한 것으로 표시했다. 가로축은 138만 명부터 시작한다. 그림: 대전뉴스위키</p>
+</div><div id="tip"></div>
+<script>
+const tip=document.getElementById('tip');
+document.querySelectorAll('.hit').forEach(g=>{
+ const show=(x,yy)=>{tip.innerHTML=g.dataset.tip.split('|').join('<br>');tip.style.display='block';tip.style.left=(x+14)+'px';tip.style.top=(yy-10)+'px';};
+ g.addEventListener('mousemove',e=>show(e.clientX,e.clientY));
+ g.addEventListener('mouseleave',()=>tip.style.display='none');
+ g.addEventListener('focus',()=>{const r=g.getBoundingClientRect();show(r.right,r.top+20);});
+ g.addEventListener('blur',()=>tip.style.display='none');
+});
+</script>
+<script>(function(){function s(){parent.postMessage({dwnFigHeight:document.documentElement.scrollHeight},'*')}addEventListener('load',s);addEventListener('resize',s);if(window.ResizeObserver)new ResizeObserver(s).observe(document.body);s()})();</script>
+</body></html>
